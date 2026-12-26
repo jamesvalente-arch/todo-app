@@ -92,6 +92,7 @@ function renderTask(task) {
         li.remove();
         renderTask(task);
         updateTaskCounts();
+        checkEmptyLists();
     });
 
     // Handle delete button
